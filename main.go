@@ -14,7 +14,7 @@ import (
 func main() {
 	// Create Fiber instance with custom config
 	app := fiber.New(fiber.Config{
-		AppName:          "Fiber Docker App v1.0.0",
+		AppName:          "Fiber Docker App v2.0.0",
 		ServerHeader:     "Fiber",
 		ReadBufferSize:   16384,           // 16KB - เพิ่มขนาด buffer สำหรับ request headers
 		WriteBufferSize:  16384,           // 16KB - เพิ่มขนาด buffer สำหรับ response
